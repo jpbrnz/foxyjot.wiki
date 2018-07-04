@@ -1,4 +1,4 @@
-Welcome to the foxyjot wiki!
+STEP BY STEP INSTALL GUIDE
 
 Below is an easy to follow step by step guide to deploying FoxyJot.
 
